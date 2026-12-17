@@ -8,17 +8,13 @@ Bounty: https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to
 
 **Entry:** A tiny, earnest kitchen robot dusted in flour, proudly holding a hilariously lopsided loaf of sourdough bread.
 
-## About this entry
+## Two characters, one joke
 
-This bounty asks for one square picture of a tiny, earnest kitchen robot dusted in flour, proudly holding a hilariously lopsided loaf of sourdough bread. The picture keeps that exact moment front and centre: the small robot, flour on its head and shoulders, a tilted chef's hat, both little arms raised under a loaf that leans heavily to one side.
+The picture is a duet. The robot contributes total sincerity: flour everywhere, hat tilted by effort, both arms raised in the universal posture of a champion. The loaf contributes the comedy, leaning so far to one side that the robot's pride becomes the funniest possible caption for it. Neither half works alone — a crooked loaf on a counter is just bread, and a proud robot holding nothing is just a robot — so the frame keeps the pair centred and lets everything else stay quiet.
 
-The comedy is in the contrast. The robot's bearing is completely proud and serious, as if it has just won a baking championship, while the loaf itself is visibly, cheerfully crooked. Nothing else in the frame competes with that gag, so the subject, the effort and the payoff all read at a glance.
+## Details that sell the story
 
-The setting stays deliberately simple. A warm, cozy kitchen behind the robot gives the scene its storybook feeling without clutter, and the soft light keeps the character lovable and earnest rather than generic. The image carries no text, no brand logos and no known characters, and the scene is family-friendly throughout.
-
-## Crooked outside, perfect inside
-
-The picture freezes the moment before anyone tastes the loaf, so the program supplies the missing verdict: the crust crackles, the crumb is soft, and the famous lean turns out to be the ideal angle for tearing off the first warm corner. A baking triumph does not need symmetry; it needs a corner worth fighting over, and this loaf has exactly one.
+The flour is evidence, not decoration: it tells the viewer the baking really happened in this kitchen. The warm, simple background keeps the scene in storybook territory and stops any clutter from competing with the gag. There is no text, no branding and no borrowed character anywhere in the image, and the program supplies the epilogue the still frame cannot: the baker's official statement that the loaf is bowing, and a taste verdict confirming the crumb forgives the geometry.
 
 ## How it runs
 
@@ -26,7 +22,7 @@ The picture freezes the moment before anyone tastes the loaf, so the program sup
 python3 main.py
 ```
 
-Running the program checks from the PNG header that the picture is exactly 1024x1024, then copies `entry.png` byte-for-byte to `/output/entry.png` so the judging copy is identical to the original. The file is 459,335 bytes, under the 1 MiB gate. It also prints the flour note, the baker's statement and the taste-test verdict.
+The program reads the PNG header to confirm the picture is exactly 1024x1024, then copies `entry.png` byte-for-byte to `/output/entry.png`, so the judged file is bit-identical to the original. At 459,335 bytes it sits comfortably under the 1 MiB gate. It also prints the receipt tag, the flour note, the statement and the verdict.
 
 ## Files
 
@@ -39,4 +35,4 @@ Running the program checks from the PNG header that the picture is exactly 1024x
 
 MIT - see `LICENSE` for the full text.
 
-*The loaf leans because it is bowing to the audience.*
+*The loaf is bowing. It is not falling.*
